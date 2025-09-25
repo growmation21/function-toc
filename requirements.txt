@@ -1,0 +1,13 @@
+# Function TOC - Table of Contents Generator Dependencies
+# Core dependencies for analyzing Python projects and generating documentation
+
+# Data manipulation and CSV handling
+pandas>=1.3.0
+
+# Markdown processing and formatting
+markdown>=3.3.0
+
+# Development and testing dependencies (optional)
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.9.0
